@@ -1,7 +1,7 @@
 ## OSI Model and Data Communication Analogy with my previous work experience
 
 ![](https://shardeum.org/blog/wp-content/uploads/2022/09/The-Physical-Layer-in-OSI-Model-Explained-thumbnail.jpg)
-Source: Shardeum.org
+_Source: Shardeum.org_
 
 As a restaurant manager, you are responsible for ensuring that the customer's order is delivered to the table accurately and on time. The OSI model can be compared to the process of taking and fulfilling a customer's order.
 
