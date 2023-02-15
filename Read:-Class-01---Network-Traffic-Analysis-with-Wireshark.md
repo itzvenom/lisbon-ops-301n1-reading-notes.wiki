@@ -14,7 +14,7 @@ Also, the OSI model serves as a reference point for network architecture and pro
 
 ### Analogy with my previous work experience
 
-As a restaurant manager, you are responsible for ensuring that the customer's order is delivered to the table accurately and on time. The OSI model can be compared to the process of taking and fulfilling a customer's order.
+As a previous restaurant manager, you are responsible for ensuring that the customer's order is delivered to the table accurately and on time. The OSI model can be compared to the process of taking and fulfilling a customer's order.
 
 At the physical layer (Layer 1), you have the raw materials and ingredients that are used to prepare the customer's meal. This layer is analogous to the physical medium, such as cables or wireless signals, that are used to transmit data.
 
