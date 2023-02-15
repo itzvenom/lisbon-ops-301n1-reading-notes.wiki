@@ -1,7 +1,18 @@
-## OSI Model and Data Communication Analogy with my previous work experience
+## OSI Model and Data Communication
 
 ![](https://shardeum.org/blog/wp-content/uploads/2022/09/The-Physical-Layer-in-OSI-Model-Explained-thumbnail.jpg)
 _Source: Shardeum.org_
+
+### Why does the OSI Model matter?
+
+The OSI model is a framework that provides a perspective of how data is transmitted between different devices and applications.
+The model breaks down the data into smaller packets, which facilitates transmission across networks. In turn, this guarantees reliable and efficient data transmission, even in the most complicated network environments.
+
+In the context of cybersecurity, comprehension of network data delivery is indispensable for safeguarding networks and devices from potential cyber threats. If cybersecurity professionals have a thorough understanding of how data is transmitted and received, they can then identify vulnerabilities in the network, develop a strategy to secure them as well as implementing the correct security measures to each individual situation.
+
+Also, the OSI model serves as a reference point for network architecture and protocol design. It offers a standardized language for network engineers and developers, facilitating effective communication and collaboration on projects. This leads to the development of efficient and secure network systems that enable organizations to achieve their business objectives.
+
+### Analogy with my previous work experience
 
 As a restaurant manager, you are responsible for ensuring that the customer's order is delivered to the table accurately and on time. The OSI model can be compared to the process of taking and fulfilling a customer's order.
 
