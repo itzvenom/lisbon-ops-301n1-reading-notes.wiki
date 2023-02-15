@@ -1,5 +1,7 @@
 # Welcome to the reading-notes wiki!
 
+Tracking of observations and questions from the reading assignments throughout my course.
+
 ## Things I want to know more about
 
 Memorize the most common ports:
