@@ -1,6 +1,22 @@
 ## What is a Port Scanner and How Does it Work?
 
+"Like car burglars test door handles to see which cars are locked, a port scan is a process which identifies “open doors” to a computer. Ports are points at which information comes and goes from a computer, so by scanning for open ports, attackers can find weakened pathways with which to enter your computer." Tobias Geisler Mesevage in [Datto](https://www.datto.com/blog/what-is-port-scanning)
+
+A Port Scanner is a tool that can be used to probe a host for open, closed or filtered ports.
+
+It works by sending packets to these ports one port at a time to check how the host responds and then based on the response try to determine the state of the port.
+
+Open: The host responds, announcing it is listening and open to requests. An open port means it’s a path to attack the network.
+Closed: The host responds, but notes there is no application listening.
+Filtered: The host does not respond to a request. This could mean the packet was dropped by some reason such as congestion or a firewall.
+
+Bad actors can use port scanners to exploit vulnerabilities by finding vulnerable services running on the host.
+Security analysts can also use port scans to confirm network security policies giving an important insight into the level of security offered by their networks.
+
 ## Why does Port Scanning matter?
+
+Port Scanning tools gives us a way to automatically check for port states as well as fingerprinting different services and OSs.
+While bad actors can use port scanners to exploit vulnerabilities by finding vulnerable services running on the host, security analysts can also use port scans to confirm network security policies giving an important insight into the level of security offered by their networks and see exactly what a bad actor could see if they used the tool.
 
 ## Common Ports
 
