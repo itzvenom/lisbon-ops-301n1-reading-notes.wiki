@@ -11,6 +11,7 @@ Closed: The host responds, but notes there is no application listening.
 Filtered: The host does not respond to a request. This could mean the packet was dropped by some reason such as congestion or a firewall.
 
 ![SYN Scan Example](https://i.imgur.com/tIavau7.png)
+_Example of a SYN Scan and different host responses_
 
 Bad actors can use port scanners to exploit vulnerabilities by finding vulnerable services running on the host.
 Security analysts can also use port scans to confirm network security policies giving an important insight into the level of security offered by their networks.
