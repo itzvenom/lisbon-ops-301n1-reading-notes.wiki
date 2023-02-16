@@ -33,3 +33,5 @@ By understanding the OSI model in this way, you can see how the different layers
 Wireshark is a network protocol analyser that captures network packets in real-time, decoding and interpreting their contents. At this moment, it supports over 1,000 network protocols, it helps its user to detect network anomalies and security breaches, as well as troubleshooting and fault analysis.
 
 Wireshark can also be extended with various plugins, enabling users to add custom functionality to the tool. This makes it possible to create custom protocol dissectors, capture interfaces, and more.
+
+## Things I want to know more about
