@@ -1,5 +1,8 @@
 ## What is a Network Segmentation and how does it work?
 
+![https://images.squarespace-cdn.com/content/v1/52ae955ce4b04f67f91b6df5/1539617577717-4AKI2VV9FIUZEJY2P352/SegmentedNetwork.png](https://images.squarespace-cdn.com/content/v1/52ae955ce4b04f67f91b6df5/1539617577717-4AKI2VV9FIUZEJY2P352/SegmentedNetwork.png)
+_Source: ckd3.com / Example of a Home Network Segmentation_
+
 ## Why does Network Segmentation matter?
 
 Network Segmentation matters because because it limits the impact of security incidents, controls the spread of malware, minimizes network downtime, and increases network performance. When we divide the network into smaller segments, each of those with its own set of security policies and access controls, it allows administrators to secure and manage the network infrastructure more effectively. Some industry regulations and standards require Network Segmentation, to ensure the protection of sensitive data and mitigating the risks of possible cyber threats. For organizations and IT professionals, understanding the importance of Network Segmentation and implementing it is highly advantageous in terms of reducing risk and enhancing security.
