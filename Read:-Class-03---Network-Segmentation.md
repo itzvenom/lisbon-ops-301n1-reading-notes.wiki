@@ -2,6 +2,8 @@
 
 ## Why does Network Segmentation matter?
 
+Network Segmentation matters because because it limits the impact of security incidents, controls the spread of malware, minimizes network downtime, and increases network performance. When we divide the network into smaller segments, each of those with its own set of security policies and access controls, it allows administrators to secure and manage the network infrastructure more effectively. Some industry regulations and standards require Network Segmentation, to ensure the protection of sensitive data and mitigating the risks of possible cyber threats. For organizations and IT professionals, understanding the importance of Network Segmentation and implementing it is highly advantageous in terms of reducing risk and enhancing security.
+
 ## Classful Subnetting
 
 ## VLANs and Trunking
