@@ -3,6 +3,12 @@
 ![https://images.squarespace-cdn.com/content/v1/52ae955ce4b04f67f91b6df5/1539617577717-4AKI2VV9FIUZEJY2P352/SegmentedNetwork.png](https://images.squarespace-cdn.com/content/v1/52ae955ce4b04f67f91b6df5/1539617577717-4AKI2VV9FIUZEJY2P352/SegmentedNetwork.png)
 _Source: ckd3.com / Example of a Home Network Segmentation_
 
+In short Network Segmentation "is a way to isolate devices on separate networks to achieve better sharing of throughput or bandwidth to the Internet, securing systems with more sensitive data, and separating systems from people and other systems that don’t have a need to connect to them." CKD3, October 15, 2018 by Chuck Davis
+
+Network segmentation works by creating virtual boundaries that keep devices within a particular segment from communicating with devices in other segments without proper authorization. This technique makes it more challenging for attackers to move laterally across the network, helping to protect critical resources and sensitive data from unauthorized access. Imagine if you will, a vast and intricate network, visualize the same network being sliced into smaller and more manageable segments, each with its own devices, users, and permissions. 
+
+By segmenting the network, we create individual domains with their own rules, reducing the chances of a single point of failure and limiting the spread of malicious traffic.
+
 ## Why does Network Segmentation matter?
 
 Network Segmentation matters because because it limits the impact of security incidents, controls the spread of malware, minimizes network downtime, and increases network performance. When we divide the network into smaller segments, each of those with its own set of security policies and access controls, it allows administrators to secure and manage the network infrastructure more effectively. Some industry regulations and standards require Network Segmentation, to ensure the protection of sensitive data and mitigating the risks of possible cyber threats. For organizations and IT professionals, understanding the importance of Network Segmentation and implementing it is highly advantageous in terms of reducing risk and enhancing security.
