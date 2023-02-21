@@ -15,6 +15,11 @@ Network Segmentation matters because because it limits the impact of security in
 
 ## Classful Subnetting
 
+"Classful addressing divides the IPv4 address space (0.0.0.0-255.255.255.255) into 5 IP address classes: A, B, C, D, and E. However, class A networks, along with class B networks and class C networks, are used for network hosts. Class D networks, which cover the 224.0.0.0-239.255.255.255 IP address range, are reserved for multicasting, and class E (240.0.0.0-255.255.255.255) is reserved for “future use.”"
+
+![https://img-blog.csdn.net/20150731231518566](https://img-blog.csdn.net/20150731231518566)
+_Source: Csdn.net_
+
 ## VLANs and Trunking
 
 ## Analogy from your previous work or home experience
