@@ -23,6 +23,16 @@ _Source: Csdn.net_
 
 ## VLANs and Trunking
 
+VLANs make it so we can segment networks virtually (by using software) so different VLANs cannot communicate with each other unless do define them to.
+
+![https://www.networkacademy.io/sites/default/files/inline-images/VLANs%20routing.gif](https://www.networkacademy.io/sites/default/files/inline-images/VLANs%20routing.gif)
+
+By using this image example, we can see that VLAN 10 endpoints can only talk to other endpoints connected to VLAN 10 and endpoints on VLAN 20 can only talk to other endpoints connected to VLAN 20.
+
+Trunking make it possible to connect VLAN 10 to VLAN 20 on both sides by using two switches in Trunk Mode as seen in the picture below. This way different VLANs in different switches can connect to each other.
+
+![image](https://user-images.githubusercontent.com/20626461/220420900-acc636d4-ad12-41f8-a653-5e0743261573.png)
+
 ## Analogy from your previous work or home experience
 
 As a previous restaurant manager the kitchen, dining area and bar must be separated to ensure a smooth operations. Each area has its own staff, equipment, etc and combining them would lead to chaos. Trying to make an analogy means that network segmentation separates different parts of a network into smaller and much more manageable segments of a bigger network. Each one of those segments has its own set of devices, users, and permissions which makes them isolated from the whole network, preventing the spread of malware or unauthorized access to possible critical resources. Network Administrators, just like a restaurant manager must keep an eye on each area of the restaurant (Network) to ensure they are operating efficiently.
