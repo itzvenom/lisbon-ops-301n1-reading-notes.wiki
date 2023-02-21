@@ -27,11 +27,15 @@ VLANs make it so we can segment networks virtually (by using software) so differ
 
 ![https://www.networkacademy.io/sites/default/files/inline-images/VLANs%20routing.gif](https://www.networkacademy.io/sites/default/files/inline-images/VLANs%20routing.gif)
 
+_Source: NetworkAcademy.io_
+
 By using this image example, we can see that VLAN 10 endpoints can only talk to other endpoints connected to VLAN 10 and endpoints on VLAN 20 can only talk to other endpoints connected to VLAN 20.
 
 Trunking make it possible to connect VLAN 10 to VLAN 20 on both sides by using two switches in Trunk Mode as seen in the picture below. This way different VLANs in different switches can connect to each other.
 
-![image](https://user-images.githubusercontent.com/20626461/220420900-acc636d4-ad12-41f8-a653-5e0743261573.png)
+![https://www.networkacademy.io/sites/default/files/inline-images/VLAN-Tagging.gif](https://www.networkacademy.io/sites/default/files/inline-images/VLAN-Tagging.gif)
+
+_Source: NetworkAcademy.io_
 
 ## Analogy from your previous work or home experience
 
