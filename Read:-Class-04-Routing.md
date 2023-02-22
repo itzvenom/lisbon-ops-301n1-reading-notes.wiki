@@ -22,4 +22,8 @@ For information of advantages and disadvantages of each Topology and how to choo
 
 ## Analogy from your previous work or home experience
 
+Just as a router receives data packets and makes decisions on where to send them, a restaurant manager receives customers and makes decisions on where to seat them.
+
+In the same way, a router uses routing tables to determine the best path for data packets, a restaurant manager uses their knowledge of the restaurant's layout and availability to determine the best table for each customer.
+
 ## Things I want to know more about
