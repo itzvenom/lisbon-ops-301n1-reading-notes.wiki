@@ -1,6 +1,8 @@
 ## What is a Site-to-Site VPN?
 
-A Site-to-Site VPN, also known as a router-to-router VPN, is a type of virtual private network that enables secure communication between two or more remote networks or sites. It works by creating a virtual encrypted tunnel between the local network of one site and the remote network of another. This tunnel is established by configuring VPN gateways or routers at each site to authenticate and encrypt traffic. The traffic is then transmitted through the tunnel, which provides confidentiality, integrity, and authentication to the data being transmitted.
+A Site-to-Site VPN, also known as a router-to-router VPN, is a type of virtual private network that enables secure communication between two or more remote networks or sites. 
+It works by creating a virtual encrypted tunnel between the local network of one site and the remote network of another. This tunnel is established by configuring VPN gateways or routers at each site to authenticate and encrypt traffic. 
+The traffic is then transmitted through the tunnel, which provides confidentiality, integrity, and authentication to the data being transmitted.
 Site-to-Site VPNs allow organizations to extend their network securely across different physical locations, as if they were all on the same local network making them a valuable tool for for example remote workers.
 
 ![https://pei.com/wp-content/uploads/2016/08/site2site-help.png](https://pei.com/wp-content/uploads/2016/08/site2site-help.png)
