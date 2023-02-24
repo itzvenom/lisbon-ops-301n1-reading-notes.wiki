@@ -26,7 +26,7 @@ Enters: Dynamic Routing
 
 There are numerous dynamic routing protocols, and each of these protocols has its own way of establishing a routing table and finding the optimal route between two points.
 
-**Distance-vector routing protocols **determine the best route based on the distance to a connection. The information exchanged between routers is used to determine the number of hops or routers required to reach another network.
+**Distance-vector routing protocols** determine the best route based on the distance to a connection. The information exchanged between routers is used to determine the number of hops or routers required to reach another network.
 
 Examples of distance-vector routing protocols include Routing Information Protocol (RIP) and Enhanced Interior Gateway Routing Protocol (EIGRP), which is prevalent in Cisco devices.
 
