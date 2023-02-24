@@ -11,7 +11,7 @@ _Source: pei.com_
 
 Site-to-Site VPN is important because it enables secure communication between geographically dispersed networks. This is particularly critical for businesses that need to transmit sensitive data between different locations.
 
-![https://s3.linksys.com/support/images/4222-001.png](https://s3.linksys.com/support/images/4222-001.png)
+![https://i.ibb.co/zbHFzNk/4222-001.jpg](https://i.ibb.co/zbHFzNk/4222-001.jpg)
 
 _Source: linksys.com_
 
