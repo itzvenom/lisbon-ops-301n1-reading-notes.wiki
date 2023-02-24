@@ -4,11 +4,16 @@ A Site-to-Site VPN, also known as a router-to-router VPN, is a type of virtual p
 Site-to-Site VPNs allow organizations to extend their network securely across different physical locations, as if they were all on the same local network making them a valuable tool for for example remote workers.
 
 ![https://pei.com/wp-content/uploads/2016/08/site2site-help.png](https://pei.com/wp-content/uploads/2016/08/site2site-help.png)
+
 _Source: pei.com_
 
 ## Why does Site-to-Site VPN matter?
 
 Site-to-Site VPN is important because it enables secure communication between geographically dispersed networks. This is particularly critical for businesses that need to transmit sensitive data between different locations.
+
+![https://s3.linksys.com/support/images/4222-001.png](https://s3.linksys.com/support/images/4222-001.png)
+
+_Source: linksys.com_
 
 ## Remote Access
 
