@@ -38,7 +38,7 @@ Lastly you can join both forces by having a **Hybrid routing protocol** a good e
 
 ## Network Switching
 
-A network switch forwards traffic based on destination MAC addresses and how it builds and updates the MAC address table (which correlates MAC Addresses to Interfaces) by examining the source MAC address of incoming traffic. Switches also prevent loops on the network and how they flood traffic when they don't have an entry for a specific MAC address. ARP protocol used by devices to obtain the MAC address of a remote device on an IPv4 network.
+A network switch forwards traffic based on destination MAC addresses and how it builds and updates the MAC address table (which correlates MAC Addresses to Interfaces) by examining the source MAC address of incoming traffic. Switches also prevent loops on the network and how they flood traffic when they don't have an entry for a specific MAC address. ARP protocol is used by devices to obtain the MAC address of a remote device on an IPv4 network.
 
 ## Analogy from your previous work or home experience
 
