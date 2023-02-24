@@ -19,8 +19,13 @@ _Source: linksys.com_
 
 ## Remote Access
 
+Remote access is the ability to see and control the desktop of a remote device from a remote location. There are various remote access technologies available, including Remote Desktop Protocol (RDP), Microsoft's Remote Desktop, and Virtual Network Computing (VNC). VNC is the most common remote access technology, and it uses the Remote Frame Buffer (RFB) protocol to share the screen and control the remote desktop. Out-of-band management refers to methods of accessing infrastructure devices when an organization's primary internet connection is unavailable.
+
 
 ## Other Useful Protocols
+
+Internet Control Message Protocol (ICMP), which is used for management and control of devices across the network. GRE (Generic Routing Encapsulation) to create a tunnel between devices. The IPsec suite provides encryption and security for data travelling across an IP network.
+The use of authentication headers in IPsec communications include a hash of the information contained in the packet, as well as a shared key that is used to secure the communication. When used with tunnel mode, this provides an extra layer of security for the data being sent.
 
 ## Analogy from your previous work or home experience
 
@@ -28,3 +33,5 @@ A restaurant manager must ensure that each table is securely and privately reser
 The restaurant manager also needs to control the flow of customers and their interactions with the staff, just as a VPN tunnel controls the flow of data and interactions between two separate networks, he also has to ensure that all staff communicate effectively with each other and with the customers, just as a VPN tunnel establishes a communication channel between two networks while keeping "distance" for the rest of the Internet.
 
 ## Things I want to know more about
+
+IPsec protocol suite in detail.
