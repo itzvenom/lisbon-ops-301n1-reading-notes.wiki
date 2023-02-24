@@ -26,15 +26,7 @@ Enters: Dynamic Routing
 
 There are numerous dynamic routing protocols, and each of these protocols has its own way of establishing a routing table and finding the optimal route between two points.
 
-**Distance-vector routing protocols** determine the best route based on the distance to a connection. The information exchanged between routers is used to determine the number of hops or routers required to reach another network.
-
-Examples of distance-vector routing protocols include Routing Information Protocol (RIP) and Enhanced Interior Gateway Routing Protocol (EIGRP), which is prevalent in Cisco devices.
-
-**Link-state protocols**, evaluate the status of the network and determines whether traffic can flow across that connection as well as consider the speed of the network links. This means you may end up taking some additional hops, but ultimately, you’re transmitting that traffic over a much faster network.
-
-One very common version of a link-state routing protocol is OSPF, or Open Shortest Path First, and it’s commonly used on some of the largest networks to provide dynamic routing.
-
-Lastly you can join both forces by having a **Hybrid routing protocol** a good example of this is: BGP or the Border Gateway Protocol
+![https://www.ciscopress.com/content/images/chap3_9781587133237/elementLinks/03fig09_alt.jpg](https://www.ciscopress.com/content/images/chap3_9781587133237/elementLinks/03fig09_alt.jpg)
 
 ## Network Switching
 
