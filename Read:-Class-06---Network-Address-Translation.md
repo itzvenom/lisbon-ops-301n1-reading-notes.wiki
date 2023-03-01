@@ -34,6 +34,7 @@ Finally, a Personal Area Network (PAN) is a personal computer network that cover
 In summary, WANs are long distance networks that connect devices in different cities or countries, MANs cover metropolitan areas, LANs are short distance networks that cover limited areas and PANs are personal networks of devices close to each other.
 
 ![https://www.businesstechweekly.com/wp-content/uploads/2021/08/LAN-vs-WAN-Types-of-Business-Networks.jpg](https://www.businesstechweekly.com/wp-content/uploads/2021/08/LAN-vs-WAN-Types-of-Business-Networks.jpg)
+
 _Source: businesstechweekly.com_
 
 ## IPv4 and IPv6 Addressing
