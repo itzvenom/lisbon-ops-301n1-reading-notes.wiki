@@ -9,6 +9,11 @@ _Source: NordVPN_
 
 But NAT isn't just about assigning IP addresses. It also adds an extra layer of security to your network. By hiding the private IP addresses of devices on your network, it makes it more difficult for hackers to target them.
 
+There are different types of NAT, these being:
+
+![https://ipcisco.com/wp-content/uploads/2018/10/nat-types-www.ipcisco.com_.jpg](https://ipcisco.com/wp-content/uploads/2018/10/nat-types-www.ipcisco.com_.jpg)
+_Source: ipcisco.com_
+
 ## Why does Network Address Translation matter?
 
 NAT is a crucial component of modern computer networking, providing both security and accessibility for devices on the network.
@@ -38,5 +43,17 @@ In summary, WANs are long distance networks that connect devices in different ci
 _Source: businesstechweekly.com_
 
 ## IPv4 and IPv6 Addressing
+
+IP addressing is the basis for communication on the Internet. There are two main versions of IP addressing, IPv4 and IPv6, which use different formats to identify devices on the network.
+
+IPv4 is the oldest version of IP addressing and uses a 32-bit address format, usually written as four groups of numbers separated by full stops. Each group can have a value between 0 and 255, meaning that there are around 4.3 billion unique IPv4 addresses available. However, due to the rapid growth of the Internet, IPv4 addresses have been exhausted and there is now a huge demand for IPv6 addresses.
+
+IPv6 is the latest version of IP addressing and uses a 128-bit address format, usually written as eight groups of hexadecimal characters separated by a colon. Each group can have a value between 0 and FFFF, which means that there is an extremely large amount of unique IPv6 addresses available - about 3.4 x 10^38. This is more than enough to accommodate the growing demand for IP addresses for devices connected to the Internet.
+
+IPv6 addresses are quite long and can be difficult to read and write. To make these addresses easier to use, it is common to abbreviate them in a few ways.
+
+The first way to abbreviate an IPv6 address is to remove the leading zeroes from each group of hexadecimal characters. For example, the full address "2001:0db8:0000:0000:0000:0000:ff00:0042:8329" can be shortened to "2001:db8:0:0:0:ff00:42:8329". This makes the address easier to read and write, but may make it less clear about the missing zeros.
+
+Another common way to abbreviate IPv6 addresses is to use the double colon notation "::" to replace consecutive groups of zeros. For example, the address "2001:0db8:0000:0000:0000:ff00:0042:8329" can be shortened to "2001:db8::ff00:42:8329". Note that we can only use this abbreviation once in each IPv6 address, to avoid ambiguity.
 
 ## Things I want to know more about
