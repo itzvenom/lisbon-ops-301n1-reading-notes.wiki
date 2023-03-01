@@ -12,6 +12,7 @@ But NAT isn't just about assigning IP addresses. It also adds an extra layer of 
 There are different types of NAT, these being:
 
 ![https://ipcisco.com/wp-content/uploads/2018/10/nat-types-www.ipcisco.com_.jpg](https://ipcisco.com/wp-content/uploads/2018/10/nat-types-www.ipcisco.com_.jpg)
+
 _Source: ipcisco.com_
 
 ## Why does Network Address Translation matter?
