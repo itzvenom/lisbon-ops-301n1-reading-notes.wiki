@@ -30,6 +30,7 @@ Routers are used to connect different IP subnets together, usually in local and 
 Following is an overview of the many network devices:
 
 ![https://www.simpleimageresizer.com/_uploads/photos/413b2ff2/Types-of-Network-Devices_50.png](https://www.simpleimageresizer.com/_uploads/photos/413b2ff2/Types-of-Network-Devices_50.png)
+
 _Source: Techjockey.com_
 
 ## Network Connectors
