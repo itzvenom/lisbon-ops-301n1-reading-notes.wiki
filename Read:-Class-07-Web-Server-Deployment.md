@@ -17,6 +17,21 @@ For this, Computer network virtualization is needed, it involves separating the 
 
 ## Network Devices
 
+The hub is a multi-port repeater, which means that any information that is entered on one port will be repeated on all other interfaces on the hub. The hub is considered a level 1 device in the OSI model because it does not make intelligent decisions about where to send data.
+
+Although hubs are almost obsolete, they are still used in some networks. However, they have the disadvantage that they operate only in half duplex mode, which means that you can send or receive information from the hub, but you cannot do both at the same time. Also, as network activity and traffic increases, network efficiency decreases.
+
+Instead of hubs, switches are used today. A switch is similar to a bridge, which was used before switches existed, except that a switch is capable of making data forwarding decisions based on the destination MAC address in hardware, while a bridge does this in software. A switch is considered a level 2 device in the OSI model.
+
+Modern switches have many interfaces and can include features such as Power over Ethernet (PoE), which provides power to devices connected to it, such as VoIP phones or wireless access points.
+
+Routers are used to connect different IP subnets together, usually in local and wide area networks (LANs and WANs, respectively). A router makes data forwarding decisions based on the IP address, i.e. level 3 of the OSI model. However, some devices combine router and switch functions, and are called layer 3 switches.
+
+Following is an overview of the many network devices:
+
+![https://cdn.ttgtmedia.com/rms/onlineimages/types_of_network_devices-f_mobile.png](https://cdn.ttgtmedia.com/rms/onlineimages/types_of_network_devices-f_mobile.png)
+_Source: TechTarget.com_
+
 ## Network Connectors
 
 ## Ethernet Standards
