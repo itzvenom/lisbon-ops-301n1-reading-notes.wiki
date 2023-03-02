@@ -29,8 +29,8 @@ Routers are used to connect different IP subnets together, usually in local and 
 
 Following is an overview of the many network devices:
 
-![https://cdn.ttgtmedia.com/rms/onlineimages/types_of_network_devices-f_mobile.png](https://cdn.ttgtmedia.com/rms/onlineimages/types_of_network_devices-f_mobile.png)
-_Source: TechTarget.com_
+![https://cdn.techjockey.com/blog/wp-content/uploads/2022/03/03123440/Types-of-Network-Devices.png](https://cdn.techjockey.com/blog/wp-content/uploads/2022/03/03123440/Types-of-Network-Devices.png)
+_Source: Techjockey.com_
 
 ## Network Connectors
 
