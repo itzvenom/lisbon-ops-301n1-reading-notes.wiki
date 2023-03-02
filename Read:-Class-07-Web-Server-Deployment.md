@@ -1,4 +1,4 @@
-# What is NGINX?
+## What is NGINX?
 
 ## Why does Network Address Translation matter?
 
