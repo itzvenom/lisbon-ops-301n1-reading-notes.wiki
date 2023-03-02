@@ -35,6 +35,23 @@ _Source: Techjockey.com_
 
 ## Network Connectors
 
+Some common types of fiber optic connectors include LC connectors, which have two fibers and use locking connectors; ST connectors, which also use locking connectors but with a bayonet connection; subscriber connectors (SC), which have a square face and use a unique locking mechanism; and mechanical transfer registered jack (MT-RJ) connectors, which are very small and use a locking mechanism on top.
+
+Return loss is the amount of light that is reflected back to the source, which can create inefficiencies in light transfer. Ultra-polished connectors (UPC) have a high return loss because the bushings are connecting together at an angle of 0 degrees, which reflects some light back to the original station. Angled polished connectors (APC) have a lower return loss because there is a slight 8 degree angle between the connector types, so some light is reflected back at an angle away from the source.
+
+For voice communications, RJ11 connectors are common, which are sixth-position connectors with only two internal conductors (also called 6P2C). For Ethernet connections, RJ45 connectors are commonly used, which are eight-position connectors with all eight conductors used. RJ11 and RJ45 connectors are similar in construction, but the size of the connectors is different.
+
 ## Ethernet Standards
+
+There are several Ethernet standards that specify the technical characteristics of cables, connectors, data transmission speeds and other specifications related to Ethernet network communication. Some of the most common Ethernet standards include:
+
+10BASE-T: the oldest Ethernet standard, which specifies a data transmission speed of up to 10 Mbps over category 3 or higher twisted pair cables.
+100BASE-TX: specifies a data rate of up to 100 Mbps through category 5 twisted pair or higher cables.
+1000BASE-T, also known as Gigabit Ethernet, specifies a data rate of up to 1 Gbps through category 5e twisted pair or higher.
+10GBASE-T: Specifies a data rate of up to 10 Gbps on Category 6A twisted pair or higher.
+40GBASE-T: specifies a data rate of up to 40 Gbps over Category 8 or higher twisted pair cables.
+In addition to these standards, there are also fibre-based Ethernet standards such as 1000BASE-SX, which specifies a data transmission speed of up to 1 Gbps over multi-mode fibre optic cables, and 10GBASE-SR, which specifies a data transmission speed of up to 10 Gbps over multi-mode fibre optic cables.
+
+Ethernet standards are important to ensure that network devices can communicate with each other efficiently and reliably, regardless of manufacturer or model. When selecting an Ethernet cable or connector, it is important to verify that they meet the specifications of the appropriate standard to ensure that the network functions properly.
 
 ## Things I want to know more about
