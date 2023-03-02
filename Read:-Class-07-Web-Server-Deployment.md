@@ -4,6 +4,9 @@ Nginx is an open source HTTP and reverse proxy server, a mail proxy server, and 
 
 One of Nginx's key advantages is its ability to handle large amounts of incoming traffic. It uses a modular architecture, which allows server administrators to easily add or remove resources as needed to handle unexpected traffic spikes. This makes Nginx a popular choice for high-traffic sites, such as large enterprises and web hosting service providers.
 
+![https://www.nginx.com/wp-content/uploads/2014/03/http-keepalives-minimized.png](https://www.nginx.com/wp-content/uploads/2014/03/http-keepalives-minimized.png)
+_Source: Nginx.com_
+
 In summary, Nginx is a powerful web server tool that offers high performance, scalability and security. It is highly customizable and can be configured to meet a wide variety of server needs, making it a popular choice for businesses of all sizes.
 
 ## Network Architectures
