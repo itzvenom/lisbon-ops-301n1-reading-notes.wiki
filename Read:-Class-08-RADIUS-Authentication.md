@@ -39,6 +39,17 @@ _Source: Wallarm.com_
 
 ## RADIUS and TACACS
 
+* RADIUS (Remote Authentication Dial-In User Service) and TACACS (Terminal Access Controller Access-Control System) are authentication, authorization and accounting (AAA) management protocols used to control access to computer networks.
+* Both protocols are used to authenticate and authorize users and network devices, but differ in how they are implemented and used.
+* RADIUS is an older protocol that was originally designed to authenticate users for remote access to telephone networks.
+* RADIUS is an open and widely used network protocol that is implemented by many network hardware and software vendors.
+* TACACS was developed by Cisco Systems as a more secure and flexible alternative to RADIUS.
+* TACACS uses a cryptographic key-based authentication system to authenticate users and network devices.
+* TACACS separates the authentication, authorization and accounting functions on three separate servers, while RADIUS combines these functions on a single server.
+* TACACS offers more granular control over user access permissions, while RADIUS is simpler and offers fewer access control options.
+* TACACS is primarily used in enterprise and managed service provider (MSP) environments, while RADIUS is more commonly used in remote access networks.
+* The choice between RADIUS and TACACS depends on the security, scalability and flexibility needs of each organization.
+
 ## Kerberos
 
 * Kerberos is a network authentication protocol that was developed by MIT in the 1980s.
