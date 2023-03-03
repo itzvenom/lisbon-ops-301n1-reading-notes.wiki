@@ -17,6 +17,16 @@
 
 ## Defense in Depth
 
+* Defense in Depth is a cyber security strategy that involves implementing multiple layers of defense on a computer system.
+* The goal of Defense in Depth is to provide more robust protection against cyber attacks by preventing attackers from bypassing all security layers.
+* Defense in Depth layers can include firewalls, antivirus, intrusion detection systems, user authentication and encryption.
+* Defense in Depth can also include physical security measures, such as installing security cameras and access control systems to limit physical access to computing resources.
+* An effective Defense in Depth approach requires a careful analysis of system risks and vulnerabilities, as well as an assessment of the most common threats and attack methods.
+* Defense in Depth is an important part of cyber security strategy and is widely used in corporate, military and government environments.
+
+![https://assets.website-files.com/5ff66329429d880392f6cba2/622073c95144e3164625c6c3_Defense%20in%20Depth%20Layer.jpg](https://assets.website-files.com/5ff66329429d880392f6cba2/622073c95144e3164625c6c3_Defense%20in%20Depth%20Layer.jpg)
+_Source: Wallarm.com_
+
 ## RADIUS and TACACS
 
 ## Kerberos
