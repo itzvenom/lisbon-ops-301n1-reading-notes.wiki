@@ -15,6 +15,15 @@
 
 ## Authentication Methods
 
+* Authentication is a process of verifying the identity of a user requesting access to a system or resource.
+* There are several types of authentication methods, including knowledge-based authentication (what you know), possession-based authentication (what you have), and authentication based on physical characteristics (what you are).
+* Knowledge-based authentication requires the user to provide information that only they should know, such as passwords, security phrases, or answers to personal questions.
+* Possession-based authentication requires the user to present a physical object, such as a smart card, token, or mobile device, that contains authentication information.
+* Authentication based on physical characteristics uses the user's biological features, such as facial recognition, fingerprint, voice recognition, or iris, to verify their identity.
+* Each authentication method has its own pros and cons in terms of security, ease of use and cost.
+* The choice of authentication method depends on the security requirements of the system and the convenience of the user.
+* Multi-factor authentication combines two or more authentication methods to enhance system security.
+
 ## Defense in Depth
 
 * Defense in Depth is a cyber security strategy that involves implementing multiple layers of defense on a computer system.
