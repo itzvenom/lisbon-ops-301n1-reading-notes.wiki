@@ -34,10 +34,20 @@
 * Defense in Depth is an important part of cyber security strategy and is widely used in corporate, military and government environments.
 
 ![https://assets.website-files.com/5ff66329429d880392f6cba2/622073c95144e3164625c6c3_Defense%20in%20Depth%20Layer.jpg](https://assets.website-files.com/5ff66329429d880392f6cba2/622073c95144e3164625c6c3_Defense%20in%20Depth%20Layer.jpg)
+
 _Source: Wallarm.com_
 
 ## RADIUS and TACACS
 
 ## Kerberos
+
+* Kerberos is a network authentication protocol that was developed by MIT in the 1980s.
+* The goal of Kerberos is to provide strong and secure authentication in a distributed network environment.
+* Kerberos uses a "trusted third party" approach to authentication, where a central Kerberos server acts as a trusted arbiter to authenticate users and services on a network.
+* Kerberos uses a system of encrypted authentication tokens to protect communication between clients and servers.
+* Kerberos also uses a system of "tickets" to authorize users to access specific network resources.
+* Kerberos is widely used in enterprise network environments and on operating systems such as Microsoft Windows, macOS, and Linux.
+* Kerberos requires careful configuration and a reliable public key infrastructure to ensure authentication security.
+* Kerberos is an important component of many cyber security systems, including VPNs, SSH, and directory services such as Microsoft's Active Directory.
 
 ## Things I want to know more about
