@@ -1,13 +1,14 @@
 ## What is RADIUS?
 
-## Why does RADIUS Authentication Matter?
-
 * RADIUS (Remote Authentication Dial-In User Service) authentication is a widely used protocol for managing authentication, authorization and accounting (AAA) in computer networks.
-* RADIUS authentication is important because it helps ensure that only authorized users have access to the network.
 * RADIUS authentication is primarily used in remote access networks, such as VPN networks and wireless networks, to authenticate users connecting to the network from outside the organization.
 * RADIUS authentication allows network administrators to control who has access to the network by defining access policies based on roles, users, groups, and other variables.
 * RADIUS authentication provides a high level of security, using strong encryption and two-factor authentication to protect the network from malicious attacks.
-* RADIUS authentication is scalable and flexible, allowing organisations to manage large numbers of users and network devices.
+* RADIUS authentication is scalable and flexible, allowing organizations to manage large numbers of users and network devices.
+
+## Why does RADIUS Authentication Matter?
+
+* RADIUS authentication is important because it helps ensure that only authorized users have access to the network.
 * RADIUS authentication is also important for compliance with cybersecurity regulations such as PCI-DSS, which requires strong authentication to protect credit card data.
 * In short, RADIUS authentication is important because it helps ensure that only authorized users have access to the network, protecting the network from internal and external threats and ensuring regulatory compliance.
 
