@@ -60,9 +60,8 @@ _Source: Wallarm.com_
 * TACACS is primarily used in enterprise and managed service provider (MSP) environments, while RADIUS is more commonly used in remote access networks.
 * The choice between RADIUS and TACACS depends on the security, scalability and flexibility needs of each organization.
 
-**RADIUS uses UDP port 1812 or 1645 for authentication and port 1813 or 1646 for accounting. 
-
-TACACS uses TCP port 49 to communicate between the client and server.**
+**RADIUS uses UDP port 1812 or 1645 for authentication and port 1813 or 1646 for accounting.**
+**TACACS uses TCP port 49 to communicate between the client and server.**
 
 ## Kerberos
 
