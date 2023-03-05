@@ -1,7 +1,9 @@
 ## What is Traffic Mirroring?
 
-## why Traffic Mirroring matters?
+## Why Traffic Mirroring matters?
 
 ## How to capture network traffic? SPAN vs TAP
 
 ## Logs and Monitoring
+
+## Things I want to know more about
