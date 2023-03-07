@@ -10,6 +10,16 @@ Traffic Mirroring is a valuable technique for monitoring and securing computer n
 
 ## How to capture network traffic? SPAN vs TAP
 
+SPAN (Switched Port Analyzer) and TAP (Test Access Point) are two techniques used to monitor network traffic in real time.
+SPAN sends copies of data packets to a monitoring port on a network switch, while TAP copies network traffic passing through the port to a monitoring device.
+When using SPAN, the source port of the traffic must be configured to send copies of packets to the monitoring port. However, this can affect network performance if bandwidth is not sufficient to support port mirroring.
+TAP, on the other hand, is a hardware device that can be connected to a network port and copies traffic to a monitoring device without affecting network performance.
+SPAN is easier to configure than TAP, but may not provide complete visibility of network traffic.
+TAP provides complete visibility into network traffic, allowing for more detailed analysis, but can be more expensive and requires more configuration than SPAN.
+In summary, SPAN is a simpler and more cost-effective technique for capturing network traffic, but it may not provide complete visibility. TAP, on the other hand, is more advanced and provides complete visibility into network traffic, but can be more expensive and requires more configuration.
+
+Translated with www.DeepL.com/Translator (free version)
+
 ## Logs and Monitoring
 
 ## Things I want to know more about
