@@ -33,3 +33,5 @@ Log analysis can also be useful for compliance purposes, allowing companies to d
 It is important to implement clear network logging and monitoring policies and ensure that logs are securely stored and protected from unauthorized access.
 
 ## Things I want to know more about
+
+Reason with TAP provides more visibility of the Network than using SPAN.
