@@ -21,6 +21,18 @@ Once the internet gateway is configured, you can associate a public IP address w
 
 ## What are examples of services that would live in the publicly-accessible part of the VPC? The privately-accessible part?
 
+**Services that could be in the publicly accessible part of the VPC:**
+
+Internet accessible websites and web applications, such as an e-commerce website or a social media application.
+Online game servers that need to be accessible over the internet to external players.
+Public APIs that allow other services and applications to communicate with your system.
+
+**Services that could be in the internally accessible part of the VPC only:**
+
+Databases and application servers that do not need to be publicly accessible, such as a MySQL database server.
+Shared file storage servers and other internal services that need to be accessed only by company employees.
+Batch-processing servers that run large-scale processing jobs without the need for user interaction.
+
 ## What are the trade-offs of using a VPC vs traditional infrastructure?
 
 ## Things I want to know more about
