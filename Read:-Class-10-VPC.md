@@ -35,8 +35,6 @@ Batch-processing servers that run large-scale processing jobs without the need f
 
 ## What are the trade-offs of using a VPC vs traditional infrastructure?
 
-Advantages of VPC:
-
 ![https://s7280.pcdn.co/wp-content/uploads/2020/08/cloud-comparison.jpg.optimal.jpg](https://s7280.pcdn.co/wp-content/uploads/2020/08/cloud-comparison.jpg.optimal.jpg)
 
 ## Things I want to know more about
