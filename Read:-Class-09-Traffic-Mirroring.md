@@ -20,4 +20,12 @@ In summary, SPAN is a simpler and more cost-effective technique for capturing ne
 
 ## Logs and Monitoring
 
+Logs and network monitoring are critical for network security and to identify threats and anomalies.
+Logging allows network administrators to track the activities of users and devices connected to the network.
+Log analysis can help identify unauthorized access attempts, malicious activity, and other network anomalies.
+Log collection can be accomplished through network monitoring tools such as IDS/IPS, firewalls, switches, and routers.
+Real-time monitoring of network events can allow administrators to detect malicious activity in progress and take immediate action to stop it.
+Log analysis can also be useful for compliance purposes, allowing companies to demonstrate that they are following information security policies.
+It is important to implement clear network logging and monitoring policies and ensure that logs are securely stored and protected from unauthorized access.
+
 ## Things I want to know more about
