@@ -18,8 +18,6 @@ SPAN is easier to configure than TAP, but may not provide complete visibility of
 TAP provides complete visibility into network traffic, allowing for more detailed analysis, but can be more expensive and requires more configuration than SPAN.
 In summary, SPAN is a simpler and more cost-effective technique for capturing network traffic, but it may not provide complete visibility. TAP, on the other hand, is more advanced and provides complete visibility into network traffic, but can be more expensive and requires more configuration.
 
-Translated with www.DeepL.com/Translator (free version)
-
 ## Logs and Monitoring
 
 ## Things I want to know more about
