@@ -24,3 +24,6 @@ Tracking of observations and questions from the reading assignments throughout m
 
 [Read: Class 10 - VPC](https://github.com/itzvenom/reading-notes/wiki/Read:-Class-10-VPC)
 
+[Read: Class 11 - Windows Server](https://github.com/itzvenom/reading-notes/wiki/Read:-Class-11-Windows-Server)
+
+
