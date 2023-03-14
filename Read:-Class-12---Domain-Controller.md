@@ -7,6 +7,12 @@ A Windows domain is a network of interconnected computers that are controlled by
 
 There are many types of dangerous attacks, including record poisoning, DNS reflection attack, zone hijacking, DNS amplification attacks, DNS DDoS attacks, NXDOMAIN type attack, DNS suppression attack, response spoofing and tunnelling attacks. Doing regular DNS software updates is a start, but you need zone authentication, firewall configuration, zone transfer limitation, and constant monitoring for suspicious activity as well as DNSSEC.
 
+Example of a DNS Attack:
+
+![https://www.imperva.com/learn/wp-content/uploads/sites/13/2019/01/DNS-spoofing-1.jpg](https://www.imperva.com/learn/wp-content/uploads/sites/13/2019/01/DNS-spoofing-1.jpg)
+
+Amazing read from a real case: [https://twitter.com/SlowMist_Team/status/1557568346199310338](https://twitter.com/SlowMist_Team/status/1557568346199310338)
+
 ## Overview of DNS
 
 DNS is a technology that converts domain names into IP addresses, which is important because humans are good at remembering names but bad at remembering sequences of numbers (IP Addresses) so it would be hard to be typing in a bunch of complicated numbers every time they want to access a resource.
