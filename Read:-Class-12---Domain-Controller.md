@@ -18,4 +18,12 @@ _Source: intmain.co_
 
 ## DNS Record Types
 
+There are several types of DNS records, each with a specific function. Some of the most common types include:
+
+A: Maps a domain name to an IPv4 address.
+AAAA: Maps a domain name to an IPv6 address.
+CNAME: Creates an alias for another domain name.
+MX: Specifies the e-mail server responsible for receiving e-mails sent to the domain.
+TXT: Allows the domain owner to add free text to be associated to the domain name.
+
 ## Things I want to know more about
