@@ -5,7 +5,7 @@ A Windows domain is a network of interconnected computers that are controlled by
 
 ## Top 10 Dangerous DNS Attacks Types and The Prevention Measures
 
-There are many types of dangerous attacks, including record poisoning, DNS reflection attack, zone hijacking, DNS amplification attacks, DNS DDoS attacks, NXDOMAIN type attack, DNS suppression attack, response spoofing and tunnelling attacks. You need to be up to date, you trash! Doing regular DNS software updates is a start, but you need zone authentication, firewall configuration, zone transfer limitation, and constant monitoring for suspicious activity.
+There are many types of dangerous attacks, including record poisoning, DNS reflection attack, zone hijacking, DNS amplification attacks, DNS DDoS attacks, NXDOMAIN type attack, DNS suppression attack, response spoofing and tunnelling attacks. Doing regular DNS software updates is a start, but you need zone authentication, firewall configuration, zone transfer limitation, and constant monitoring for suspicious activity.
 
 ## Overview of DNS
 
