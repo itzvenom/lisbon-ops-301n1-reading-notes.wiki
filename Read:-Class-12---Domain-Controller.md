@@ -10,6 +10,7 @@ There are many types of dangerous attacks, including record poisoning, DNS refle
 Example of a DNS Attack:
 
 ![https://www.imperva.com/learn/wp-content/uploads/sites/13/2019/01/DNS-spoofing-1.jpg](https://www.imperva.com/learn/wp-content/uploads/sites/13/2019/01/DNS-spoofing-1.jpg)
+_Source: Imperva.com_
 
 Amazing read from a real case: [https://twitter.com/SlowMist_Team/status/1557568346199310338](https://twitter.com/SlowMist_Team/status/1557568346199310338)
 
