@@ -19,3 +19,5 @@ In a client/server setup, DHCP works like a charm as DHCP server assigns IP addr
 An IP address is requested from the DHCP server whenever a device connects to the network. The DHCP server then responds with an available IP address on the network. The DNS server address, the IP address lease time, and other network information are also available through the DHCP server.
 The IP address is held exclusively for the device during the lease duration. The device must either request a new IP address from the DHCP server or renew its current one after the lease time has ended.
 Using DHCP makes network administration simple by automating and simplifying IP address assignment.
+
+![https://cdn.bt-pon.com/wp-content/uploads/2021/12/image-1.png](https://cdn.bt-pon.com/wp-content/uploads/2021/12/image-1.png)
