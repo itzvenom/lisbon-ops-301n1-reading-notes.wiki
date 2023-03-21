@@ -29,3 +29,20 @@ You commonly see 802.11 networks operating at either 2.4 gigahertz or 5-gigahert
 There are three non-overlapping channels available in North America– channel 1, channel 6, and channel 11. When we introduced the 5-gigahertz range, we also introduced a large number of available frequencies. Everything that is not the red colour is available for use in 802.11.
 
 There are only two contiguous 160-megahertz channels available on the 5-gigahertz spectrum. Some of these channel widths are, obviously, only available if you’re using the 5 gigahertz frequencies. 802.11ac device needs at least 80 megahertz of bandwidth as part of the standard.
+
+## Wireless Technologies
+
+The 2.4-gigahertz spectrum is used by our 802.11 networks, and there are 20-megahertz, 40-MHz, 80-MHz, 160-MHz, and 160-MHz bandwidths available. 802.11 supports ad hoc communications, which allows us to create a connection between two devices without using any type of access point. When you connect to a wireless network, you're connecting to the SSID, or Service Set Identifier, of the wireless network, but behind the scenes, you're actually connecting to the MAC address, or MAC address, of the access point. An ESSID is a simple design of a network switch connecting to two different access points, and devices in both areas of the building communicating to whatever access point may be local to them. 
+Multi-user MIMO (MIMO) is an important addition to the 802.11 standard. It allows us to send information between devices using multiple antennas and reconstructed using advanced digital signal processing. 802.11ac and 802.11ax introduce OFDMA, allowing us to send multiple streams of data, but only the data required for the individual devices. Traditional access points include omnidirectional antennas and directional antennas. Yagi antennas are common and don't take up much room.
+
+## Wireless Encryption
+
+If you're using a wireless network in your company, you have to authenticate users before granting them access to the wireless network. This ensures that everything sent across the network is only sent to people who are authorized to be on the wireless network.
+One type of encryption you might find on a legacy wireless device is WPA. It was introduced in 2002 as a replacement for WEB, and used an encryption cipher of RC4, along with a Temporal Key Integrity Protocol, or TKIP.
+Wireless networks are insecure because anyone can read the information going over the air. To protect your information, you need to encrypt the data being sent over the network using WPA2 or WPA3.
+
+There's a handshake method that occurs between the client and the access point when connecting to a WPA2 network. If you can derive the hash, you can eventually determine what the pre-shared key is.
+If you're using a short pre-shared key or a name that's very common from the dictionary, it's very easy to brute force, but we've also been able to increase the speed of our brute force attacks.
+
+![https://forum.huawei.com/enterprise/en/data/attachment/forum/202203/05/034741cvisdxtgsv7mb3ij.jpg](https://forum.huawei.com/enterprise/en/data/attachment/forum/202203/05/034741cvisdxtgsv7mb3ij.jpg)
+
