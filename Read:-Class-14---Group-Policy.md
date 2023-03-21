@@ -1,5 +1,7 @@
 ## What is Group Policy (GPO) and What Role Does It Play in Data Security
 
+![https://www.datalinknetworks.net/hs-fs/hubfs/Blog%20Graphics.png?width=1290&name=Blog%20Graphics.png](https://www.datalinknetworks.net/hs-fs/hubfs/Blog%20Graphics.png?width=1290&name=Blog%20Graphics.png)
+
 When it comes to keeping your data safe on Microsoft Windows, Group Policy is essential (GPO). Instead of making users cope with many security rules, GPO allows administrators to define and enforce the same policies across the whole network.
 
 GPO allows you to configure security measures such as strong passwords, data encryption, and firewall settings on all of your devices. This ensures that every device on the network adheres to the same security standards.
