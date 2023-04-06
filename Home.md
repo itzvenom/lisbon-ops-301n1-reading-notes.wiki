@@ -1,6 +1,6 @@
-# Welcome to the reading-notes wiki!
+# Welcome to the Lisbon-ops-301n1 Reading Notes wiki!
 
-Tracking of observations and questions from the reading assignments throughout my course.
+Tracking of observations and questions from the reading assignments throughout my [CodeFellows Ops 301: Networking and Systems Administration](https://www.codefellows.org/courses/ops-301/networking-and-systems-administration/) course by [<Academia de Código_>](https://www.cybersecurity.academiadecodigo.org/).
 
 ## TABLE OF CONTENTS:
 
